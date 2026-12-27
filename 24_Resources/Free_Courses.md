@@ -1,4 +1,3 @@
-
 # AI DevOps Junction – Free AI Courses
 
 A curated collection of free AI learning resources for DevOps Engineers, covering AI fundamentals, Generative AI, LLMs, AI Agents, MCP, RAG, AI Engineering and Cloud-Native AI.

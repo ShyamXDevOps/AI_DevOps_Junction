@@ -1,4 +1,3 @@
-
 # AI DevOps Junction – Certifications and Digital Badges
 
 A centralized collection of AI, Generative AI, LLM Engineering, AI Agents, Cloud-Native AI and DevOps credentials.
@@ -218,7 +217,7 @@ Topics:
 - Kubernetes-Based AI
 
 Resources:
-- https://www.redhat.com/en/technologies/cloud-computing/openshift/openshift-ai
+- https://www.redhat.com/en/products/ai/openshift-ai
 - https://www.redhat.com/en/services/training-and-certification
 
 ## 4.3 AWS – AI and Machine Learning
@@ -254,7 +253,7 @@ Official portals:
 - Microsoft: https://learn.microsoft.com/en-us/credentials/
 - AWS: https://aws.amazon.com/certification/
 - Google Cloud: https://cloud.google.com/learn/certification
-- Red Hat: https://www.redhat.com/en/services/certification
+- Red Hat: https://www.redhat.com/en/services/training-and-certification
 - NVIDIA: https://www.nvidia.com/en-us/learn/certification/
 
 Always verify the current exam names, availability, prerequisites and fees before registration.

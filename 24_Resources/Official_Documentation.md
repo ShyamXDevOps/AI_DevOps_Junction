@@ -1,4 +1,3 @@
-
 # AI DevOps Junction – Official Documentation
 
 A centralized collection of official technical documentation for learning, developing, deploying, securing and operating AI applications.
@@ -51,7 +50,7 @@ Topics:
 - Embeddings
 
 Documentation:
-- https://ai.google.dev/gemini-api/docs
+- https://aistudio.google.com/docs
 
 ## 1.4 Microsoft Foundry
 
@@ -64,7 +63,7 @@ Topics:
 - Azure AI integration
 
 Documentation:
-- https://learn.microsoft.com/en-us/azure/ai-foundry/
+- https://learn.microsoft.com/en-us/azure/foundry/
 
 ---
 
@@ -80,8 +79,8 @@ Topics:
 - GPU Computing
 
 Documentation:
-- https://pytorch.org/docs/stable/index.html
-- https://pytorch.org/tutorials/
+- https://docs.pytorch.org/docs/stable/index.html
+- https://docs.pytorch.org/tutorials/
 
 ## 2.2 TensorFlow
 
@@ -160,8 +159,8 @@ Documentation:
 ## 4.1 Prompt Engineering
 
 Documentation:
-- https://platform.openai.com/docs/guides/prompt-engineering
-- https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
 
 Topics:
 - Prompt design
@@ -223,7 +222,7 @@ Topics:
 - RAG implementation
 
 Documentation:
-- https://docs.trychroma.com/
+- https://docs.trychroma.com/docs/overview/introduction
 
 ## 5.2 Qdrant
 
@@ -277,7 +276,7 @@ Reference documentation:
 
 - LangChain RAG: https://docs.langchain.com/oss/python/langchain/rag
 - LlamaIndex: https://developers.llamaindex.ai/python/
-- Chroma: https://docs.trychroma.com/
+- Chroma: https://docs.trychroma.com/docs/overview/introduction
 - Qdrant: https://qdrant.tech/documentation/
 
 ---
@@ -342,7 +341,7 @@ Topics:
 - Custom evaluations
 
 Documentation:
-- https://deepeval.com/docs
+- https://docs.confident-ai.com/
 
 ## 8.3 Langfuse
 

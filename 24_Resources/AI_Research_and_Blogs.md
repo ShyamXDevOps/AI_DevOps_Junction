@@ -1,4 +1,3 @@
-
 # AI DevOps Junction – AI Research and Engineering Blogs
 
 A curated collection of AI research papers, engineering blogs, technical articles and industry updates.
@@ -38,7 +37,7 @@ https://arxiv.org/
   - Research Implementations
 
 Website:
-https://paperswithcode.com/
+https://huggingface.co/papers/trending
 
 ## 1.3 Hugging Face Papers
 
@@ -68,7 +67,7 @@ Topics:
 
 Resources:
 - https://openai.com/research/
-- https://openai.com/index/
+- https://openai.com/news/
 
 ## 2.2 Anthropic Research
 
@@ -96,7 +95,7 @@ Topics:
 - AI for Science
 
 Resource:
-https://deepmind.google/discover/blog/
+https://deepmind.google/blog/
 
 ## 2.4 Google Research
 
@@ -250,7 +249,7 @@ Resources:
 - https://www.anthropic.com/engineering
 - https://huggingface.co/papers
 - https://github.com/microsoft/ai-agents-for-beginners
-- https://modelcontextprotocol.io/blog
+- https://blog.modelcontextprotocol.io/
 - https://blog.modelcontextprotocol.io/
 
 ---
@@ -271,7 +270,7 @@ Important topics:
 Resources:
 
 - https://docs.ragas.io/
-- https://deepeval.com/docs
+- https://docs.confident-ai.com/
 - https://langfuse.com/docs
 - https://arize.com/docs/phoenix
 

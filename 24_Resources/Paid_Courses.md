@@ -1,4 +1,3 @@
-
 # AI DevOps Junction – Paid AI Courses
 
 A curated list of optional paid courses for developing advanced AI engineering and DevOps skills.

@@ -1,4 +1,3 @@
-
 # AI DevOps Junction – Hands-on Labs
 
 A centralized collection of practical environments, interactive labs and engineering exercises for learning Artificial Intelligence and implementing AI in DevOps.
@@ -96,7 +95,7 @@ https://huggingface.co/docs/transformers/
   - RAG applications
 
 Link:
-https://docs.trychroma.com/
+https://docs.trychroma.com/docs/overview/introduction
 
 ## 3.2 Qdrant
 
@@ -191,7 +190,7 @@ https://docs.ragas.io/
   - Automated LLM testing
 
 Link:
-https://deepeval.com/docs
+https://docs.confident-ai.com/
 
 ## 5.3 Langfuse
 
@@ -225,19 +224,7 @@ Links:
 - https://kodekloud.com/free-courses
 - https://kodekloud.com/courses/
 
-## 6.2 AI Reliability Labs
-
-- Purpose: Explore reliability engineering concepts for AI systems.
-- Practical focus:
-  - AI reliability
-  - Evaluation
-  - Monitoring
-  - Failure analysis
-
-Link:
-https://ai-reliability-labs.com/
-
-## 6.3 CNCF – LLMs in Action
+## 6.2 CNCF – LLMs in Action
 
 - Provider: CNCF
 - Purpose: Explore LLMs in cloud-native environments.
@@ -276,7 +263,7 @@ Practical topics:
 - Enterprise AI infrastructure
 
 Link:
-https://www.redhat.com/en/technologies/cloud-computing/openshift/openshift-ai
+https://www.redhat.com/en/products/ai/openshift-ai
 
 ## 7.3 Kubeflow
 

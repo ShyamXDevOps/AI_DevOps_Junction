@@ -1,4 +1,3 @@
-
 # AI DevOps Junction – YouTube Learning Channels
 
 A curated collection of YouTube channels for learning Artificial Intelligence, Machine Learning, Generative AI, LLMs, RAG, AI Agents, MCP, LLMOps, MLOps and AI-powered DevOps.
@@ -115,7 +114,7 @@ Focus:
 - Model Research
 
 Channel:
-https://www.youtube.com/@AnthropicAI
+https://www.youtube.com/@anthropic-ai
 
 Priority: HIGH
 
@@ -272,7 +271,7 @@ Focus:
 - LLM Evaluation
 
 Channel:
-https://www.youtube.com/@mlflow
+https://www.youtube.com/@mlflowoss
 
 Priority: MEDIUM
 
@@ -319,7 +318,7 @@ Focus:
 - AI Application Containers
 
 Channel:
-https://www.youtube.com/@Docker
+https://www.youtube.com/@DockerInc
 
 Priority: HIGH
 
