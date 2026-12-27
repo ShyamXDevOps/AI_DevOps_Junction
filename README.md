@@ -54,14 +54,14 @@ Follow the canonical 24-week progression defined in [AI Learning Roadmap](00_Roa
 
 | Phase | Weeks | Learning Area | Primary Modules | Status |
 |---|---|---|---|---|
-| **Phase 1** | 1–3 | AI Foundations | `01_AI_Foundations` | In Progress |
-| **Phase 2** | 4–6 | Generative AI and LLM Fundamentals | `03_Generative_AI`, `04_LLM_Fundamentals`, `05_Prompt_Engineering` | Not Started |
-| **Phase 3** | 7–9 | Python for AI Engineering | `06_Python_for_AI`, `07_AI_APIs_and_Integration` | Not Started |
-| **Phase 4** | 10–12 | RAG and Vector Databases | `08_Embeddings_and_Vector_Databases`, `09_RAG_Architecture` | Not Started |
-| **Phase 5** | 13–15 | AI Agents and MCP | `10_AI_Agents`, `11_MCP_and_Tool_Calling` | Not Started |
-| **Phase 6** | 16–18 | AI Evaluation, Observability and Security | `12_AI_Evaluation_and_Evals`, `13_AI_Security_and_Governance` | Not Started |
-| **Phase 7** | 19–21 | AI for DevOps and AIOps | `15_AIOps_and_Observability`, `16_AI_for_DevOps` | Not Started |
-| **Phase 8** | 22–24 | AI Deployment, MLOps and LLMOps | `14_MLOps_and_LLMOps`, `17_Cloud_Native_AI`, `18_AI_Deployment_and_Infrastructure` | Not Started |
+| **Phase 1** | 1–3 | AI Foundations | [01_AI_Foundations](01_AI_Foundations/01_Introduction_to_AI/README.md) (5 modules) | Content Ready / Learning In Progress |
+| **Phase 2** | 4–6 | Generative AI and LLM Fundamentals | [03_Generative_AI](03_Generative_AI/README.md), [04_LLM_Fundamentals](04_LLM_Fundamentals/README.md), [05_Prompt_Engineering](05_Prompt_Engineering/README.md) | Content Ready / Learning Not Started |
+| **Phase 3** | 7–9 | Python for AI Engineering | [06_Python_for_AI](06_Python_for_AI/README.md), [07_AI_APIs_and_Integration](07_AI_APIs_and_Integration/README.md) | Content Ready / Learning Not Started |
+| **Phase 4** | 10–12 | RAG and Vector Databases | [08_Embeddings_and_Vector_Databases](08_Embeddings_and_Vector_Databases/README.md), [09_RAG_Architecture](09_RAG_Architecture/README.md) | Content Ready / Learning Not Started |
+| **Phase 5** | 13–15 | AI Agents and MCP | [10_AI_Agents](10_AI_Agents/README.md), [11_MCP_and_Tool_Calling](11_MCP_and_Tool_Calling/README.md) | Content Ready / Learning Not Started |
+| **Phase 6** | 16–18 | AI Evaluation, Observability and Security | [12_AI_Evaluation_and_Evals](12_AI_Evaluation_and_Evals/README.md), [13_AI_Security_and_Governance](13_AI_Security_and_Governance/README.md) | Content Ready / Learning Not Started |
+| **Phase 7** | 19–21 | AI for DevOps and AIOps | [15_AIOps_and_Observability](15_AIOps_and_Observability/README.md), [16_AI_for_DevOps](16_AI_for_DevOps/README.md) | Content Ready / Learning Not Started |
+| **Phase 8** | 22–24 | AI Deployment, MLOps and LLMOps | [14_MLOps_and_LLMOps](14_MLOps_and_LLMOps/README.md), [17_Cloud_Native_AI](17_Cloud_Native_AI/README.md), [18_AI_Deployment_and_Infrastructure](18_AI_Deployment_and_Infrastructure/README.md) | Content Ready / Learning Not Started |
 
 > Supplemental tracks in `02_Machine_Learning_and_Deep_Learning` and `19_AI_Tools_and_Frameworks` provide deeper reference coverage alongside the 8 core phases.
 
@@ -73,9 +73,9 @@ Follow the canonical 24-week progression defined in [AI Learning Roadmap](00_Roa
 
 | Tracking Area | Status | Notes |
 |---|---|---|
-| A. Repository Preparation | Completed | Structure, README, roadmap, glossary, 8 resource libraries, CI checks |
+| A. Repository Preparation & Curriculum | Completed | All 8 phases + 17 runnable labs + quizzes + interview guides + 5 project blueprints + CI checks |
 | B. Actual AI Learning | In Progress | Phase 1 — Module 01 (`01_Introduction_to_AI`) active; Phases 2–8 Not Started |
-| C. Practical Exercises | Completed | Exercise 01 & Exercise 02 verified (`qwen2.5:1.5b` local Ollama run) |
+| C. Practical Exercises | Completed | 17 runnable Python labs syntax-checked & executed (Exercise 02 verified with local `qwen2.5:1.5b`) |
 | D. Practical Projects | Not Started | 0 of 5 capstone projects started |
 | E. Certifications | Not Started | Planned tracks documented in [Certification Roadmap](00_Roadmap_and_Planning/Certification_Roadmap.md) |
 
@@ -88,29 +88,29 @@ See full details in [Learning Tracker](00_Roadmap_and_Planning/Learning_Tracker.
 | Directory / File | Purpose | Content Status |
 |---|---|---|
 | [`00_Roadmap_and_Planning/`](00_Roadmap_and_Planning/AI_Learning_Roadmap.md) | Roadmap, tracker, glossary, and certification plan | Populated |
-| [`01_AI_Foundations/`](01_AI_Foundations/01_Introduction_to_AI/README.md) | AI basics, architecture, assignments, and hands-on monitoring labs | In Progress (Module 01) |
-| `02_Machine_Learning_and_Deep_Learning/` | ML and Deep Learning reference concepts | Planned |
-| `03_Generative_AI/` | Generative AI theory and applications | Planned |
-| `04_LLM_Fundamentals/` | LLM architecture, tokens, context, and inference | Planned |
-| `05_Prompt_Engineering/` | Prompt design patterns for engineering tasks | Planned |
-| `06_Python_for_AI/` | Python scripting, JSON/YAML, HTTP, and SDKs | Planned |
-| `07_AI_APIs_and_Integration/` | Working with local and cloud LLM APIs | Planned |
-| `08_Embeddings_and_Vector_Databases/` | Embeddings, similarity search, and vector stores | Planned |
-| `09_RAG_Architecture/` | Retrieval-Augmented Generation pipelines | Planned |
-| `10_AI_Agents/` | Agent architectures, reasoning loops, and memory | Planned |
-| `11_MCP_and_Tool_Calling/` | Model Context Protocol servers, clients, and tool calling | Planned |
-| `12_AI_Evaluation_and_Evals/` | Datasets, RAG evals, faithfulness, and testing | Planned |
-| `13_AI_Security_and_Governance/` | Prompt injection, guardrails, privacy, and governance | Planned |
-| `14_MLOps_and_LLMOps/` | Model lifecycle, serving, versioning, and operations | Planned |
-| `15_AIOps_and_Observability/` | Tracing, log analysis, anomaly detection, and cost tracking | Planned |
-| `16_AI_for_DevOps/` | AI workflows for CI/CD, IaC, Docker, and DevSecOps | Planned |
-| `17_Cloud_Native_AI/` | Running AI workloads on Kubernetes and cloud-native stacks | Planned |
-| `18_AI_Deployment_and_Infrastructure/` | Quantization, GPU/CPU serving, and deployment patterns | Planned |
-| `19_AI_Tools_and_Frameworks/` | Comparisons and guides for modern AI frameworks | Planned |
-| `20_Practical_Projects/` | End-to-end capstone engineering projects | Planned |
-| [`21_Labs_and_Exercises/`](21_Labs_and_Exercises/README.md) | Index of hands-on labs and exercises | Active Index |
-| [`22_Quizzes_and_Interview_Questions/`](22_Quizzes_and_Interview_Questions/README.md) | Assessments and interview prep index | Active Index |
-| [`23_Certifications/`](23_Certifications/README.md) | Certification tracking index | Active Index |
+| [`01_AI_Foundations/`](01_AI_Foundations/01_Introduction_to_AI/README.md) | AI basics, architecture, assignments, and hands-on monitoring labs | Content Ready (5 modules) |
+| [`02_Machine_Learning_and_Deep_Learning/`](02_Machine_Learning_and_Deep_Learning/README.md) | ML and Deep Learning reference concepts | Content Ready |
+| [`03_Generative_AI/`](03_Generative_AI/README.md) | Generative AI theory and applications | Content Ready |
+| [`04_LLM_Fundamentals/`](04_LLM_Fundamentals/README.md) | LLM architecture, tokens, context, and inference | Content Ready |
+| [`05_Prompt_Engineering/`](05_Prompt_Engineering/README.md) | Prompt design patterns for engineering tasks | Content Ready |
+| [`06_Python_for_AI/`](06_Python_for_AI/README.md) | Python scripting, JSON/YAML, HTTP, and SDKs | Content Ready |
+| [`07_AI_APIs_and_Integration/`](07_AI_APIs_and_Integration/README.md) | Working with local and cloud LLM APIs | Content Ready |
+| [`08_Embeddings_and_Vector_Databases/`](08_Embeddings_and_Vector_Databases/README.md) | Embeddings, similarity search, and vector stores | Content Ready |
+| [`09_RAG_Architecture/`](09_RAG_Architecture/README.md) | Retrieval-Augmented Generation pipelines | Content Ready |
+| [`10_AI_Agents/`](10_AI_Agents/README.md) | Agent architectures, reasoning loops, and memory | Content Ready |
+| [`11_MCP_and_Tool_Calling/`](11_MCP_and_Tool_Calling/README.md) | Model Context Protocol servers, clients, and tool calling | Content Ready |
+| [`12_AI_Evaluation_and_Evals/`](12_AI_Evaluation_and_Evals/README.md) | Datasets, RAG evals, faithfulness, and testing | Content Ready |
+| [`13_AI_Security_and_Governance/`](13_AI_Security_and_Governance/README.md) | Prompt injection, guardrails, privacy, and governance | Content Ready |
+| [`14_MLOps_and_LLMOps/`](14_MLOps_and_LLMOps/README.md) | Model lifecycle, serving, versioning, and operations | Content Ready |
+| [`15_AIOps_and_Observability/`](15_AIOps_and_Observability/README.md) | Tracing, log analysis, anomaly detection, and cost tracking | Content Ready |
+| [`16_AI_for_DevOps/`](16_AI_for_DevOps/README.md) | AI workflows for CI/CD, IaC, Docker, and DevSecOps | Content Ready |
+| [`17_Cloud_Native_AI/`](17_Cloud_Native_AI/README.md) | Running AI workloads on Kubernetes and cloud-native stacks | Content Ready |
+| [`18_AI_Deployment_and_Infrastructure/`](18_AI_Deployment_and_Infrastructure/README.md) | Quantization, GPU/CPU serving, and deployment patterns | Content Ready |
+| [`19_AI_Tools_and_Frameworks/`](19_AI_Tools_and_Frameworks/README.md) | Comparisons and guides for modern AI frameworks | Content Ready |
+| [`20_Practical_Projects/`](20_Practical_Projects/01_AI_Knowledge_Assistant/README.md) | 5 capstone project blueprints | Blueprints Ready |
+| [`21_Labs_and_Exercises/`](21_Labs_and_Exercises/README.md) | Index of hands-on labs and exercises | Populated Index |
+| [`22_Quizzes_and_Interview_Questions/`](22_Quizzes_and_Interview_Questions/README.md) | Assessments and interview prep index | Populated Index |
+| [`23_Certifications/`](23_Certifications/README.md) | Certification tracking index | Populated Index |
 | [`24_Resources/`](24_Resources/README.md) | Curated free/paid courses, docs, labs, repos, blogs, and channels | Populated (8 libraries) |
 | `diagrams/` | Shared architecture diagrams and visual exports | Planned |
 | `images/` | Screenshots and media assets | Planned |
