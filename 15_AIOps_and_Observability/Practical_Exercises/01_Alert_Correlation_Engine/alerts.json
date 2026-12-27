@@ -1,0 +1,7 @@
+[
+  {"ts": "2026-12-27T10:00:05Z", "service": "payments-api", "alert": "HighLatencyP99", "severity": "warning"},
+  {"ts": "2026-12-27T10:00:18Z", "service": "payments-api", "alert": "HighLatencyP99", "severity": "warning"},
+  {"ts": "2026-12-27T10:01:02Z", "service": "payments-api", "alert": "PodCrashLoop", "severity": "critical"},
+  {"ts": "2026-12-27T10:01:10Z", "service": "payments-api", "alert": "HTTP5xxSpike", "severity": "critical"},
+  {"ts": "2026-12-27T10:02:00Z", "service": "auth-service", "alert": "CertExpiringSoon", "severity": "warning"}
+]
