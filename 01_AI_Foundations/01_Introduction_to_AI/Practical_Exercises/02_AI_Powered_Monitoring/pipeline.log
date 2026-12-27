@@ -1,0 +1,12 @@
+2026-12-23 09:00:00 | INFO | Pipeline execution started
+2026-12-23 09:00:05 | INFO | Source code checkout completed
+2026-12-23 09:00:10 | INFO | Python dependencies installation started
+2026-12-23 09:00:20 | INFO | Python dependencies installed successfully
+2026-12-23 09:00:25 | INFO | Unit tests execution started
+2026-12-23 09:00:40 | INFO | Unit tests completed successfully
+2026-12-23 09:00:45 | INFO | Docker image build started
+2026-12-23 09:01:00 | WARNING | Docker build taking longer than expected
+2026-12-23 09:01:15 | ERROR | Docker image build failed
+2026-12-23 09:01:20 | ERROR | Failed to download base image
+2026-12-23 09:01:25 | ERROR | Docker registry connection timed out
+2026-12-23 09:01:30 | INFO | Pipeline execution stopped

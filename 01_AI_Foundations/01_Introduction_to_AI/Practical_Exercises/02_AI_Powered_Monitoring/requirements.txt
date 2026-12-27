@@ -1,0 +1,2 @@
+# Python standard library only.
+# Ollama is accessed through its local HTTP REST API.
