@@ -1,0 +1,65 @@
+name: Repository Quality Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate Python syntax
+        run: |
+          python3 - <<'EOF'
+          import ast, pathlib, sys
+          py_files = sorted(p for p in pathlib.Path(".").rglob("*.py") if ".git" not in p.parts)
+          errors = 0
+          for p in py_files:
+              try:
+                  ast.parse(p.read_text(encoding="utf-8"), filename=str(p))
+                  print(f"[PASS] {p}")
+              except SyntaxError as exc:
+                  print(f"[FAIL] {p}:{exc.lineno}: {exc.msg}")
+                  errors += 1
+          if errors:
+              sys.exit(1)
+          print(f"Validated {len(py_files)} Python file(s).")
+          EOF
+
+      - name: Validate relative Markdown links
+        run: |
+          python3 - <<'EOF'
+          import pathlib, re, sys
+          md_files = sorted(p for p in pathlib.Path(".").rglob("*.md") if ".git" not in p.parts)
+          broken = []
+          total = 0
+          for p in md_files:
+              text = p.read_text(encoding="utf-8", errors="ignore")
+              # Skip fenced code blocks
+              text = re.sub(r"```.*?```", "", text, flags=re.S)
+              for m in re.finditer(r"\[[^\]]*\]\(([^)]+)\)", text):
+                  url = m.group(1).strip()
+                  if url.startswith(("http://", "https://", "#", "mailto:")):
+                      continue
+                  target = url.split("#", 1)[0]
+                  if not target:
+                      continue
+                  total += 1
+                  if not (p.parent / target).resolve().exists():
+                      broken.append((str(p), url))
+          if broken:
+              for src, link in broken:
+                  print(f"[BROKEN] {src} -> {link}")
+              sys.exit(1)
+          print(f"Validated {total} relative Markdown link(s) across {len(md_files)} file(s).")
+          EOF
