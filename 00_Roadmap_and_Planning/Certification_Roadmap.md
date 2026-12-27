@@ -1,4 +1,3 @@
-
 # AI DevOps Junction – Certification Roadmap
 
 ## 1. Objective
@@ -84,7 +83,7 @@ Links:
 - KodeKloud: https://kodekloud.com/
 - Red Hat: https://docs.redhat.com/en/learn/ai-foundations
 - CNCF: https://www.cncf.io/
-- Microsoft: https://learn.microsoft.com/en-us/azure/ai-foundry/
+- Microsoft: https://learn.microsoft.com/en-us/azure/foundry/
 
 ## 4. Professional Certification Opportunities
 
@@ -103,7 +102,7 @@ Official certification portals:
 - Microsoft: https://learn.microsoft.com/en-us/credentials/
 - AWS: https://aws.amazon.com/certification/
 - Google Cloud: https://cloud.google.com/learn/certification
-- Red Hat: https://www.redhat.com/en/services/certification
+- Red Hat: https://www.redhat.com/en/services/training-and-certification
 - NVIDIA: https://www.nvidia.com/en-us/learn/certification/
 
 Note: Professional exams may require payment. Verify current exam availability, eligibility and fees before enrolling.
@@ -148,3 +147,6 @@ Before adding any credential to LinkedIn or a resume:
 
 **Goal:** Build verifiable AI knowledge and practical engineering skills alongside the DevOps learning journey.
 
+---
+
+**Navigation:** [Master README](../README.md) | [AI Learning Roadmap](AI_Learning_Roadmap.md) | [Learning Tracker](Learning_Tracker.md) | [Certifications Library](../24_Resources/Certifications_and_Badges.md)
