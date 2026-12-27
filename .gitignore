@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AI DevOps Junction: keep sample exercise logs tracked
+!**/Practical_Exercises/**/*.log
+
+# Local LLM / ML model weights and caches
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.ckpt
+.ollama/
+
+# Infrastructure / Terraform local state
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
